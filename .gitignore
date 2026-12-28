@@ -1,0 +1,12 @@
+node_modules/
+cypress/screenshots/
+cypress/videos/
+cypress/results/
+cypress/reports/
+.env
+.env.*
+cypress.env.json
+.DS_Store
+*.log
+docs/api.md
+docs/casos-de-teste.md

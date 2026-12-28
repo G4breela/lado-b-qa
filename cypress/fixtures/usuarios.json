@@ -1,0 +1,12 @@
+{
+  "demo": {
+    "name": "Lia",
+    "email": "lia@example.com",
+    "password": "Vinil123"
+  },
+  "novo": {
+    "name": "Nina",
+    "email": "nina@example.com",
+    "password": "Discos12"
+  }
+}

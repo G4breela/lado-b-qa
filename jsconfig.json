@@ -1,0 +1,4 @@
+{
+  "compilerOptions": { "types": ["cypress"], "target": "ES2022" },
+  "include": ["cypress/**/*.js", "cypress/**/*.d.ts", "cypress.config.js"]
+}

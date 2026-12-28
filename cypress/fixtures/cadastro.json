@@ -1,0 +1,84 @@
+{
+    "cadastro": [
+        {
+            "id":"ct008",
+            "descricao":"Validar cadastro de e-mail sem @",
+            "name": "Taynara", 
+            "email": "taynara.luques3exemple.com",
+            "senha": "Senha1234"
+        },
+        {
+            "id":"ct008",
+            "descricao":"Validar cadastro de e-mail sem @",
+           "name": "Gabriela", 
+            "email": "gabriela.luques3exemple.com",
+            "senha": "Senha1234" 
+        },
+        {
+            "id": "ct009",
+            "descricao":"Validar cadastro de e-mail sem o dominio",
+           "name": "Gabriela", 
+            "email": "gabriela.luques3@.com",
+            "senha": "Senha1234" 
+        },
+        {
+            "id": "ct010",
+            "descricao":"Validar cadastro de e-mail com dois @",
+           "name": "Gabriela", 
+            "email": "gabriela.luques3@@exemple.com",
+            "senha": "Senha1234" 
+        },
+        {
+            "id": "ct010",
+            "descricao":"Validar cadastro de e-mail com dois @",
+           "name": "Thaynara", 
+            "email": "thaynara@teste@exemple.com",
+            "senha": "Senha1234" 
+        },
+        {
+            "id": "ct011",
+            "descricao":"E-mail sem identificação antes do @",
+           "name": "Thaynara", 
+            "email": "exemple.com",
+            "senha": "Senha1234" 
+        },
+
+        {
+            "id": "ct012",
+            "descricao":"Validar cadastro de e-mail sem o dominio",
+            "name": "Taynara", 
+            "email": "taynara.luques3@",
+            "senha": "Senha1234"
+        },
+        {
+            "id": "ct013",
+            "descricao":"Validar cadastro de e-mail com espaço interno",
+            "name": "Luciana", 
+            "email": "luciana silva@exemple.com",
+            "senha": "Senha1234"
+        },
+        {
+            "id": "ct014",
+            "descricao":"Validar cadastro de e-mail do dominio sem o ponto",
+            "name": "Luciana", 
+            "email": "luciana silva@exemple.com",
+            "senha": "Senha1234"
+        },
+
+        {
+            "id": "ct015",
+            "descricao":"Validar cadastro de e-mail campo obrigatório vazio",
+            "name": "", 
+            "email": "",
+            "senha": ""
+        },
+
+         {
+            "id": "ct016",
+            "descricao":"Validar cadastro de e-mail válido",
+            "name": "Gabriela", 
+            "email": "gabriela@exemple.com",
+            "senha": "Senha1234"
+        }
+]
+}

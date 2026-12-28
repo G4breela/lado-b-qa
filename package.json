@@ -1,0 +1,17 @@
+{
+  "name": "lado-b-qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio de QA com testes de cadastro, login e sessão em Cypress e Node.js",
+  "engines": { "node": ">=22.15.0" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node scripts/run-cypress.js run",
+    "cy:open": "node scripts/run-cypress.js open",
+    "test:api": "node --test tests/api.test.js",
+    "test:all": "npm run test:api && npm test"
+  },
+  "devDependencies": {
+    "cypress": "15.21.2"
+  }
+}
